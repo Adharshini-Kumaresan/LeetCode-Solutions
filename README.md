@@ -9,6 +9,7 @@ Java solutions with explanations, complexity analysis and reproducible local tes
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array / Hash Set | [Solution and tests](HashSet/0217_Contains_Duplicate/) |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix Sum / Hash Map | [Solution and tests](PrefixSum/0560_Subarray_Sum_Equals_K/) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Array / Binary Search | [Solution and tests](BinarySearch/0704_Binary_Search/) |
+| 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Monotonic Stack | [Solution and tests](MonotonicStack/0739_Daily_Temperatures/) |
 
 ## Run locally
 
